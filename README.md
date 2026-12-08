@@ -1,3 +1,5 @@
+![Banner Image: 3 pink window pop-ups surrounded by pink magical swirls and light pink sparkles. The banner has a lime green border, and a lime green mouse points to the middle pop-up that says Natalie Gonzalez: Software Developer, Digital Artist, and Technical Writer.](https://github.com/taligonzalez/taligonzalez/blob/main/banner.jpg?raw=true)
+
 # ABOUT ME
 Howdy! My name is Natalie Gonzalez, and I am a software engineer who focuses on developing creative solutions and products.
 
